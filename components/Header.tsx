@@ -54,7 +54,7 @@ export default function Header() {
           </button>
 
           {/* Desktop Navigation */}
-          <nav role="navigation" aria-label="Основное меню" className="hidden md:flex items-center space-x-1">
+          <nav role="navigation" aria-label="Основное меню" className="hidden xl:flex items-center space-x-1">
             {navigation.map((item) => (
               <button
                 key={item.name}
@@ -69,7 +69,7 @@ export default function Header() {
           {/* CTA Button Desktop */}
           <button
             onClick={() => scrollToSection('#contact')}
-            className="hidden md:block btn btn-primary"
+            className="hidden xl:block btn btn-primary"
           >
             Обсудить проект
           </button>
@@ -77,7 +77,7 @@ export default function Header() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="md:hidden p-2 rounded-lg hover:bg-[var(--bg-secondary)] transition-colors"
+            className="xl:hidden p-2 rounded-lg hover:bg-[var(--bg-secondary)] transition-colors"
             aria-label={isMobileMenuOpen ? 'Закрыть меню' : 'Открыть меню'}
             aria-expanded={isMobileMenuOpen}
             aria-controls="mobile-menu"
@@ -96,7 +96,7 @@ export default function Header() {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3 }}
-            className="md:hidden glass border-t border-[var(--glass-border)] overflow-hidden"
+            className="xl:hidden glass border-t border-[var(--glass-border)] overflow-hidden"
           >
             <nav role="navigation" aria-label="Мобильное меню" className="px-4 py-4 space-y-2">
               {navigation.map((item, index) => (
